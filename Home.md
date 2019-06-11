@@ -1,5 +1,5 @@
 # WasteMan
-Welcome
+Yeet
 
 ## README
 [README](https://github.com/IanEscober/WasteMan/blob/master/README.md)
