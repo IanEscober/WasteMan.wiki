@@ -10,7 +10,7 @@ Install .NET Core SDK, MongoDB and Redis if it is not already installed:
 ```console
 git clone https://github.com/IanEscober/WasteMan.git
 ```
-2. Edit the appsettings.json in `src/WasteMan.Web.Api/appsettings.json` with your values based on the prerequisites installations. A sample configuration can be found below:
+2. Edit the appsettings.json in `src\WasteMan.Web.Api\appsettings.json` with your values based on the prerequisites installations. A sample configuration can be found below:
 ```javascript
 {
   "Redis": {
@@ -45,7 +45,7 @@ git clone https://github.com/IanEscober/WasteMan.git
   }
 }
 ```
-3. After setting the configuration correctly, run the app by running:
+3. After setting the configuration correctly, navigate to `src\WasteMan.Web.Api` and run the app by:
 ```console
 dotnet run
 ```
