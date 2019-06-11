@@ -45,7 +45,7 @@ git clone https://github.com/IanEscober/WasteMan.git
   }
 }
 ```
-3. After setting the configuration correctly, navigate to `src\WasteMan.Web.Api` and run the app by:
+3. After setting the configuration correctly, within `src\WasteMan.Web.Api` run the following command:
 ```console
 dotnet run
 ```
